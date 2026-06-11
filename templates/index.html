@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Language Translator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌍 AI Language Translator</h1>
+
+    <div class="card">
+
+        <div class="language-row">
+
+            <select id="source">
+                <option value="auto">Auto Detect</option>
+            </select>
+
+            <button onclick="swapLanguages()">
+                ⇄
+            </button>
+
+            <select id="target">
+            </select>
+
+        </div>
+
+        <textarea
+        id="text"
+        placeholder="Enter text here..."
+        ></textarea>
+
+        <button class="translate-btn"
+        onclick="translateText()">
+            Translate
+        </button>
+
+        <h3>Translation</h3>
+
+        <textarea
+        id="output"
+        readonly>
+        </textarea>
+
+        <div class="buttons">
+
+            <button onclick="copyText()">
+                📋 Copy
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
